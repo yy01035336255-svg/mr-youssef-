@@ -1,0 +1,106 @@
+{
+  "american": [
+    {
+      "name": "OpenAI",
+      "base_url": "https://api.openai.com/v1",
+      "env": "OPENAI_API_KEY"
+    },
+    {
+      "name": "Anthropic",
+      "base_url": "https://api.anthropic.com/v1",
+      "env": "ANTHROPIC_API_KEY"
+    },
+    {
+      "name": "Google Gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "env": "GEMINI_API_KEY"
+    },
+    {
+      "name": "xAI",
+      "base_url": "https://api.x.ai/v1",
+      "env": "XAI_API_KEY"
+    },
+    {
+      "name": "Azure OpenAI",
+      "base_url": "https://YOUR_RESOURCE.openai.azure.com",
+      "env": "AZURE_OPENAI_KEY"
+    },
+    {
+      "name": "Amazon Bedrock",
+      "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+      "env": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "name": "Meta Llama",
+      "base_url": "https://api.llama.com/v1",
+      "env": "LLAMA_API_KEY"
+    },
+    {
+      "name": "Perplexity",
+      "base_url": "https://api.perplexity.ai",
+      "env": "PERPLEXITY_API_KEY"
+    },
+    {
+      "name": "Groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "env": "GROQ_API_KEY"
+    },
+    {
+      "name": "Together AI",
+      "base_url": "https://api.together.xyz/v1",
+      "env": "TOGETHER_API_KEY"
+    }
+  ],
+  "chinese": [
+    {
+      "name": "DeepSeek",
+      "base_url": "https://api.deepseek.com/v1",
+      "env": "DEEPSEEK_API_KEY"
+    },
+    {
+      "name": "Alibaba Qwen",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "env": "DASHSCOPE_API_KEY"
+    },
+    {
+      "name": "Zhipu GLM",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "env": "ZHIPU_API_KEY"
+    },
+    {
+      "name": "Moonshot Kimi",
+      "base_url": "https://api.moonshot.cn/v1",
+      "env": "MOONSHOT_API_KEY"
+    },
+    {
+      "name": "Baidu ERNIE",
+      "base_url": "https://aip.baidubce.com",
+      "env": "BAIDU_API_KEY"
+    },
+    {
+      "name": "ByteDance Doubao",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "env": "ARK_API_KEY"
+    },
+    {
+      "name": "Tencent Hunyuan",
+      "base_url": "https://api.hunyuan.cloud.tencent.com/v1",
+      "env": "HUNYUAN_API_KEY"
+    },
+    {
+      "name": "MiniMax",
+      "base_url": "https://api.minimax.chat/v1",
+      "env": "MINIMAX_API_KEY"
+    },
+    {
+      "name": "01.AI Yi",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "env": "YI_API_KEY"
+    },
+    {
+      "name": "SiliconFlow",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "env": "SILICONFLOW_API_KEY"
+    }
+  ]
+}
