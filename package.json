@@ -1,0 +1,14 @@
+{
+  "name": "mr-youssef-ai",
+  "private": true,
+  "version": "100.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  }
+}
