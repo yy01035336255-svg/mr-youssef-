@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Mr Youssef AI",
+    "slug": "mr-youssef-ai",
+    "version": "100.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.mryoussef.ai"
+    }
+  }
+}
